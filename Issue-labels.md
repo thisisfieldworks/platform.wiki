@@ -1,7 +1,3 @@
-# FieldWorks Platform Wiki
-
-## Issue Labels
-
 <table>
   <tr>
     <th>Priority</th>
