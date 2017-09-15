@@ -1,3 +1,5 @@
+## Issue Labels
+
 <table>
   <tr>
     <th>Priority</th>
